@@ -6,7 +6,7 @@ Tapestry will rely on the following new features in 2.0:
 * Redesigned RIFF recovery file to allow for new features going-forward.
  * Metadata Display Mode - show what's in the backup without recovering it.
 * Introduction of a "loom" Network Mode.
-* At-Runtime integrity checks of newly-designed backups
+* At-Runtime and On-Demand integrity checks of newly-designed backups
 
 # Bring Back Windows
 Windows support was broken in the 0.3.0 multithreading release - this was due to the implementation of multiprocessing which was used and a lack of an elegant way to communicate between processes, which caused the script to simply fail when running on Windows devices.
