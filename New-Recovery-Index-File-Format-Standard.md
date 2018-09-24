@@ -37,6 +37,7 @@ This table is actually a large table of smaller objects, each referenced in the 
 
 #### File Entry
 Each file entry has the following structure:
+
 |Fullname|Key|Type|Description|
 |--------|---|----|-----------|
 |Filename|fname|string|The base name of the file, with extension, if any.|
