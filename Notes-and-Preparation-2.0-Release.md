@@ -13,6 +13,8 @@ Windows support was broken in the 0.3.0 multithreading release - this was due to
 
 Since this was a fundamentally flawed design, the feature is now being added back in, by redesigning the runtime flow of the program to allow it to operate under "spawn" conditions. The biggest change will be finding a way to pass the relevant namespace to each and every process on creation. This could be as simple as objectifying the namespace and providing it to worker processes as an argument - the only necessity would be to have all "investigation" tasks done well in advance of calling for the spawn.
 
+To facilitate this the "Tasker" objects should have all information necessary for their runtime provided as arguments, OR objectise the namespace and provide it as an argument.
+
 # Redesigning the Recovery Index File Format
 Previous versions of Tapestry rely on the presence of `recovery-pkl`, a simple Pickle object which was a list of dictionaries Tapestry relies upon to recover.
 
