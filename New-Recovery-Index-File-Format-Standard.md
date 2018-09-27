@@ -37,11 +37,10 @@ This table is actually a large table of smaller objects, each referenced in the 
 
 #### File Entry
 Each file entry has the following structure:
-
 |Fullname|Key|Type|Description|
 |--------|---|----|-----------|
 |Filename|fname|string|The base name of the file, with extension, if any.|
-|Checksum|sha|bytes|The sha256().hexdigest of the file pior to compression. Used for the integrity check functions.|
+|Checksum|sha|bytes|The md5.hexdigest of the file pior to compression. Used for the integrity check functions.|
 |Category Label|category|str|The category label for the original configuration.|
 |Subcategory Path|fpath|string|The path from `category` down to the file, including the fname.|
 |File Size|fsize|int|Raw File Size in mibibytes|
