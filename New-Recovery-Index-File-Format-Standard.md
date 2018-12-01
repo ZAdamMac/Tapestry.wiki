@@ -50,25 +50,25 @@ Each file entry has the following structure:
 *This is the example RIFF used in the `unit-tests.py` script.*
 ```JSON
 {
-  metaBlock: {
-    numBlock: 1,
-    sizeLarge: 2000,
-    countFiles: 300
+  'metaBlock': {
+    'numBlock': 1,
+    'sizeLarge': 2000,
+    'countFiles': 300
   },
-  metaRun:{
-    sumBlock: 1,
-    sizeExtraLarge: 2000,
-    countFilesSum: 300,
-    dateRec: 1540139133,
-    comment: "This is just a test RIFF."
+  'metaRun':{
+    'sumBlock': 1,
+    'sizeExtraLarge': 2000,
+    'countFilesSum': 300,
+    'dateRec': 1540139133,
+    'comment': "This is just a test RIFF."
   },
-  index:{
-    fidentifier: {
-      fname: "somefilename.png",
-      md5: "aefaf7502d52994c3b01957636a3cdd2",
-      category: "files",
-      fpath: "/go/to/somefilename.png",
-      fsize: 200
+  'index':{
+    'fidentifier': {
+      'fname': "somefilename.png",
+      'md5': "aefaf7502d52994c3b01957636a3cdd2",
+      'category': "files",
+      'fpath': "/go/to/somefilename.png",
+      'fsize': 200
     }
   }
 }
