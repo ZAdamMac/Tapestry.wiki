@@ -41,34 +41,34 @@ Each file entry has the following structure:
 |Fullname|Key|Type|Description|
 |--------|---|----|-----------|
 |Filename|fname|string|The base name of the file, with extension, if any.|
-|Checksum|md5|string|The `md5.hexdigest()` of the file prior to compression. Used for the integrity check functions.|
+|Checksum|sha256|string|The `sha256.hexdigest()` of the file prior to compression. Used for the integrity check functions.|
 |Category Label|category|str|The category label for the original configuration.|
 |Subcategory Path|fpath|string|The path from `category` down to the file, including the fname.|
-|File Size|fsize|int|Raw File Size in mibibytes|
+|File Size|fsize|int|Raw File Size in bytes|
 
 ## Example RIFF
 *This is the example RIFF used in the `unit-tests.py` script.*
 ```JSON
 {
-  'metaBlock': {
-    'numBlock': 1,
-    'sizeLarge': 2000,
-    'countFiles': 300
+  "metaBlock": {
+    "numBlock": 1,
+    "sizeLarge": 2000,
+    "countFiles": 300
   },
-  'metaRun':{
-    'sumBlock': 1,
-    'sizeExtraLarge': 2000,
-    'countFilesSum': 300,
-    'dateRec': 1540139133,
-    'comment': "This is just a test RIFF."
+  "metaRun":{
+    "sumBlock": 1,
+    "sizeExtraLarge": 2000,
+    "countFilesSum": 300,
+    "dateRec": 1540139133,
+    "comment": "This is just a test RIFF."
   },
-  'index':{
-    'fidentifier': {
-      'fname': "somefilename.png",
-      'md5': "aefaf7502d52994c3b01957636a3cdd2",
-      'category': "files",
-      'fpath': "/go/to/somefilename.png",
-      'fsize': 200
+  "index":{
+    "fidentifier": {
+      "fname": "somefilename.png",
+      "sha256": "aefaf7502d52994c3b01957636a3cdd2",
+      "category": "files",
+      "fpath": "/go/to/somefilename.png",
+      "fsize": 200
     }
   }
 }
